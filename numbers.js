@@ -1,3 +1,9 @@
-let temperature = 36.6789;
+// Задание 1
+// const temperature = 36.6789;
+// console.log(temperature.toFixed(1))
 
-console.log(temperature.toFixed(1))
+//Задание 2
+let a = 17;
+let b = 5;
+console.log(Math.floor(a/b))
+console.log(a % b)
