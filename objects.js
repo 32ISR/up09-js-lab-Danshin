@@ -10,4 +10,9 @@ const book = {
     }
 }
 
-console.log(book.info())
+console.log(book.info()) 
+
+const { title, author, rating = 0 } = book
+console.log(title)
+console.log(author)
+console.log(rating)
