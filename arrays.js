@@ -10,6 +10,23 @@ const highGrades = grades.filter(grade => grade > 3)
 const gradeLabels = highGrades.map(grade => `Оценка: ${grade}`)
 console.log(gradeLabels) */
 
+/* Задание 3 пункт 3 
 const fruits = ["банан", "яблоко", "вишня", "абрикос", "груша"]
 fruits.sort((a,b) => a.localeCompare(b, "ru"))
-console.log(fruits.join(', '))
+console.log(fruits.join(', ')) */
+
+const products = [
+  { name: "Ноутбук", price: 75000 },
+  { name: "Мышь", price: 1500 },
+  { name: "Монитор", price: 32000 },
+  { name: "Клавиатура", price: 3500 },
+  { name: "Наушники", price: 8000 }
+]
+
+const affproducts = products.filter(product => product.price < 10000)
+const productsNames = products.map(product => product.name)
+const totalPrice = products.reduce((total,product) => total + product.price, 0)
+
+console.log(affproducts)
+console.log(productsNames)
+console.log(totalPrice)
