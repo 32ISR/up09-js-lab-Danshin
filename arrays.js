@@ -15,7 +15,8 @@ const fruits = ["банан", "яблоко", "вишня", "абрикос", "�
 fruits.sort((a,b) => a.localeCompare(b, "ru"))
 console.log(fruits.join(', ')) */
 
-const products = [
+/* Задание 3 пункт 4
+    const products = [
   { name: "Ноутбук", price: 75000 },
   { name: "Мышь", price: 1500 },
   { name: "Монитор", price: 32000 },
@@ -29,4 +30,8 @@ const totalPrice = products.reduce((total,product) => total + product.price, 0)
 
 console.log(affproducts)
 console.log(productsNames)
-console.log(totalPrice)
+console.log(totalPrice) */
+
+const numbers = [12, 45, 7, 33, 18]
+console.log(numbers.some(number => number > 40))
+console.log(numbers.every(number => number >5))
