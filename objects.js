@@ -18,7 +18,8 @@ console.log(title)
 console.log(author)
 console.log(rating) */
 
-const students = [
+/* Задание 5 пункт 3 
+    const students = [
   { name: "Анна", grade: 4.8, passed: true },
   { name: "Борис", grade: 2.9, passed: false },
   { name: "Вера", grade: 3.5, passed: true },
@@ -36,4 +37,13 @@ const avgGrade = totalGrade / students.length
 
 console.log("Сдавшие:",passedNames)
 console.log("Первый студент с оценкой выше 4.5:", studentsAbove)
-console.log ("Средний балл:",avgGrade)
+console.log ("Средний балл:",avgGrade) */
+
+function mergeUsers(u1,u2) {
+    return{...u1,...u2}
+}
+
+const u1 = { name: "Иван", age: 20, city: "Казань" }
+const u2 = { name: "Иван Петров", email: "ivan@mail.ru", city: "Москва" }
+
+console.log(mergeUsers(u1,u2))
