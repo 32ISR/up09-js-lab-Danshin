@@ -1,2 +1,3 @@
-sentence = "  javascript — это просто!  "
-console.log(sentence.trim())
+const sentence = "  javascript — это просто!  ";
+const trimSentence = sentence.trim()
+console.log(trimSentence[0].toUpperCase() + trimSentence.slice(1)) 
