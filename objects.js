@@ -1,3 +1,4 @@
+/* Задание 5 пункт 1 и 2 
 const book = {
     title: "Мастер и Маргарита",
     author: "Булгаков М.А",
@@ -15,4 +16,24 @@ console.log(book.info())
 const { title, author, rating = 0 } = book
 console.log(title)
 console.log(author)
-console.log(rating)
+console.log(rating) */
+
+const students = [
+  { name: "Анна", grade: 4.8, passed: true },
+  { name: "Борис", grade: 2.9, passed: false },
+  { name: "Вера", grade: 3.5, passed: true },
+  { name: "Григорий", grade: 4.1, passed: true },
+  { name: "Дарья", grade: 2.5, passed: false },
+]
+
+const passedNames = students
+.filter(students => students.passed === true)
+.map(students => students.name)
+
+const studentsAbove = students.find(students => students.grade > 4.5)
+const totalGrade = students.reduce((sum,students) => sum + students.grade, 0)
+const avgGrade = totalGrade / students.length
+
+console.log("Сдавшие:",passedNames)
+console.log("Первый студент с оценкой выше 4.5:", studentsAbove)
+console.log ("Средний балл:",avgGrade)
