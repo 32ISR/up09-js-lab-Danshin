@@ -32,6 +32,7 @@ console.log(affproducts)
 console.log(productsNames)
 console.log(totalPrice) */
 
+/* Задание 3 пункт 5
 const numbers = [12, 45, 7, 33, 18]
 console.log(numbers.some(number => number > 40))
-console.log(numbers.every(number => number >5))
+console.log(numbers.every(number => number >5)) */
