@@ -15,6 +15,10 @@ const date = "2025-03-15"
 const [year,month,day] = date.split ("-")
 console.log(`${day}.${month}.${year}`) */
 
+/* Задание 2 пункт 4 
 const name = "Node.js разработчик"
 console.log(name.startsWith("Node"))
-console.log(name.endsWith("разработчик"))
+console.log(name.endsWith("разработчик")) */
+
+const number = 42
+console.log(String(number).padStart(8,"0"))
